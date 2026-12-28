@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noctiloop.github.io/sitemap.xml
